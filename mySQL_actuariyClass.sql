@@ -1,0 +1,2 @@
+USE MINE;
+SELECT * FROM actuariy;
